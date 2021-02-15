@@ -31,4 +31,4 @@
 | 27 | User should be able to add/remove admins to their group(s) | High |  |
 | 28 | User should be able to add/remove people to group chats | High |  |
 | 29 | User should be able to add/remove admins to their chat(s) | High |  |
-| 27 | User should be able to add/remove people to their group(s) | High |  |
+| 30 | User should be able to add/remove people to their group(s) | High |  |
