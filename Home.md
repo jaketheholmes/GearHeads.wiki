@@ -6,4 +6,4 @@
 
 [Improved Use-Case Diagram (outdated)](https://github.com/jaketheholmes/GearHeads/wiki/Improved-Use-Case-Diagram)
 
-[Use-Case Diagram 3] (https://github.com/jaketheholmes/GearHeads/wiki/Use-Case-Diagram-3)
+[Use-Case Diagram 3](https://github.com/jaketheholmes/GearHeads/wiki/Use-Case-Diagram-3)
