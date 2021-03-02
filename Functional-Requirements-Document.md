@@ -33,3 +33,4 @@
 | 29 | User should be able to add/remove admins to their chat(s) | High |  |
 | 30 | User should be able to add/remove people to their group(s) | High |  |
 | 31 | User should be able to easily interact with other user(s) | High |  |
+| 32 | User should be able to log out | High | |
