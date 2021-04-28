@@ -14,4 +14,8 @@
 
 [Login Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Log-In.png)
 
-[Photo Posting Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Post-Photo.png)
+[Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Access-Blog.png)
+
+[Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Account-Details.png)
+
+[Add Admins to Group Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Group.png)
