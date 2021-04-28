@@ -12,10 +12,14 @@
 
 [Registration Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Register.png)
 
-[Post Photos Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Post-Photos.png)
+[Post Photos Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Post-Photo.png)
 
 [Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Access-Blog.png)
 
 [Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Account-Details.png)
 
 [Add Admins to Group Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Group.png)
+
+[Add Admins to Group Chat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Groupchat.png)
+
+[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
