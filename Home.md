@@ -12,7 +12,7 @@
 
 [Registration Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Register.png)
 
-[Login Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Log-In.png)
+[Post Photos Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/main/Post-Photos.png)
 
 [Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Access-Blog.png)
 
