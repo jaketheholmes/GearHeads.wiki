@@ -42,57 +42,34 @@
 
 [Enable Notifications Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Enable-Notifications.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Explore Cars Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Explore-Cars.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Interact Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Interact.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Log-In Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Log-In.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Log-Out Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Log-Out.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Post to Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Blog.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Post to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Group.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Post to Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Hashtags.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Profile Info Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Profile-Info.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Report Bugs Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Report-Bugs.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Report Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Report-Post.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Response-Photo.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Respond on Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Response.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Search Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Search-Hashtags.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Select Interests Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Select-Interests.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Tag Users in Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Tag-Users-Photo.png)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
-
+[Tag Users Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Tag-Users.png)
