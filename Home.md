@@ -60,7 +60,7 @@
 
 [Respond on Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Respond-on-Posts)
 
-[Search Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Search-Hashtags.png)
+[Search Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Search-Hashtags)
 
 [Select Interests Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Select-Interests.png)
 
