@@ -8,7 +8,7 @@
 
 [Post Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-Photos)
 
-[Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Access-Blog.png)
+[Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Access-Blogs)
 
 [Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Account-Details.png)
 
