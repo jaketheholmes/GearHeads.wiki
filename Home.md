@@ -28,9 +28,9 @@
 
 [Comment/Upvote Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote-on-Posts)
 
-[Create Groupchats Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Group-Chats.png)
+[Create Groupchats Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Create-Group-Chats)
 
-[Create Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Groups.png)
+[Create Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Create-Groups)
 
 [Create Password Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Password.png)
 
