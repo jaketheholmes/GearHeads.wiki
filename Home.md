@@ -10,7 +10,7 @@
 
 [Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Access-Blogs)
 
-[Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Account-Details.png)
+[Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Account-Details)
 
 [Add Admins to Group Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Group.png)
 
