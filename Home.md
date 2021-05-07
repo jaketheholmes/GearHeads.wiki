@@ -26,7 +26,7 @@
 
 [Comment/Upvote-Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote-on-Photos)
 
-[Comment/Upvote Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote)
+[Comment/Upvote Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote-on-Posts)
 
 [Create Groupchats Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Group-Chats.png)
 
