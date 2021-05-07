@@ -6,7 +6,7 @@
 
 [Registration Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Registration)
 
-[Post Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-Photos.png)
+[Post Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-Photos)
 
 [Access Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Access-Blog.png)
 
