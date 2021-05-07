@@ -32,17 +32,17 @@
 
 [Create Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Create-Groups)
 
-[Create Password Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Password.png)
+[Create Password Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Create-Password)
 
-[Enable Notifications Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Enable-Notifications.png)
+[Enable Notifications Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Enable-Notifications)
 
-[Explore Cars Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Explore-Cars.png)
+[Explore Cars Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Explore-Cars)
 
-[Interact Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Interact.png)
+[Interact Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Interact)
 
-[Log-In Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Log-In.png)
+[Log-In Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Log-In)
 
-[Log-Out Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Log-Out.png)
+[Log-Out Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Log-Out)
 
 [Post to Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Blog.png)
 
