@@ -50,13 +50,13 @@
 
 [Post to Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-to-Hashtags)
 
-[Profile Info Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Profile-Info.png)
+[Profile Info Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Profile-Info)
 
-[Report Bugs Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Report-Bugs.png)
+[Report Bugs Sequence Diagram](httphttps://github.com/jaketheholmes/GearHeads/wiki/Report-Bugs)
 
 [Report Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Report-Post.png)
 
-[Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Response-Photo.png)
+[Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Post)
 
 [Respond on Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Response.png)
 
