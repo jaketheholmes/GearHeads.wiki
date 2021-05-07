@@ -20,9 +20,9 @@
 
 [Add by Location Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-by-Location)
 
-[Add Users to Groupchat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Users-to-Groupchat.png)
+[Add Users to Groupchat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-Users-to-Groupchat)
 
-[Add Users to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Users-to-Groups.png)
+[Add Users to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-Users-to-Group)
 
 [Comment/Upvote-Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Comment-Upvote-Photo.png)
 
