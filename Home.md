@@ -24,9 +24,9 @@
 
 [Add Users to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-Users-to-Group)
 
-[Comment/Upvote-Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Comment-Upvote-Photo.png)
+[Comment/Upvote-Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote-on-Photos)
 
-[Comment/Upvote Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Comment-Upvote.png)
+[Comment/Upvote Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Comment-Upvote)
 
 [Create Groupchats Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Create-Group-Chats.png)
 
