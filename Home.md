@@ -12,7 +12,7 @@
 
 [Account Details Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Account-Details)
 
-[Add Admins to Group Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Group.png)
+[Add Admins to Group Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-Group-Admins)
 
 [Add Admins to Group Chat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Admins-to-Groupchat.png)
 
