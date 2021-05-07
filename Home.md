@@ -52,9 +52,9 @@
 
 [Profile Info Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Profile-Info)
 
-[Report Bugs Sequence Diagram](httphttps://github.com/jaketheholmes/GearHeads/wiki/Report-Bugs)
+[Report Bugs Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Bugs)
 
-[Report Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Report-Post.png)
+[Report Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Post)
 
 [Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Post)
 
