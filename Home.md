@@ -62,8 +62,10 @@
 
 [Search Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Search-Hashtags)
 
-[Select Interests Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Select-Interests.png)
+[Select Interests Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Select-Interests)
 
-[Tag Users in Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Tag-Users-Photo.png)
+[Tag Users in Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Tag-Users-in-Photos)
 
-[Tag Users Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Tag-Users.png)
+[Tag Users Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Tag-Users-in-Posts)
+
+[Users with Cars Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Find-Users-With-Cars)
