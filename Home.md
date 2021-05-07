@@ -16,9 +16,9 @@
 
 [Add Admins to Group Chat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-Group-Chat-Admins)
 
-[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Interest.png)
+[Add by Interest Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-by-Interest)
 
-[Add by Location Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-By-Location.png)
+[Add by Location Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Add-by-Location)
 
 [Add Users to Groupchat Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Add-Users-to-Groupchat.png)
 
