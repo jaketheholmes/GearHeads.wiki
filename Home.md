@@ -56,9 +56,9 @@
 
 [Report Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Post)
 
-[Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Report-Post)
+[Respond on Photos Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Respond-on-Photo)
 
-[Respond on Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Response.png)
+[Respond on Posts Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Respond-on-Posts)
 
 [Search Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Search-Hashtags.png)
 
