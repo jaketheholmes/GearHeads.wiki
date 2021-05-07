@@ -48,7 +48,7 @@
 
 [Post to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-to-Group)
 
-[Post to Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Hashtags.png)
+[Post to Hashtags Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-to-Hashtags)
 
 [Profile Info Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Profile-Info.png)
 
