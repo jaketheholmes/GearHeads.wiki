@@ -4,7 +4,7 @@
 
 [Use-Case Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Use-Case-Diagram-4)
 
-[Registration Sequence Diagram](<img src="https://github.com/jaketheholmes/GearHeads/blob/main/pics/Register.png" width="150%">)
+[Registration Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Register.png)
 
 [Post Photos Sequence Diagram](https://raw.githubusercontent.com/jaketheholmes/GearHeads/blob/main/pics/Post-Photo.png)
 
