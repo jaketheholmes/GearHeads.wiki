@@ -44,7 +44,7 @@
 
 [Log-Out Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Log-Out)
 
-[Post to Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Blog.png)
+[Post to Blog Sequence Diagram](https://github.com/jaketheholmes/GearHeads/wiki/Post-to-Blog)
 
 [Post to Groups Sequence Diagram](https://github.com/jaketheholmes/GearHeads/blob/main/pics/Post-to-Group.png)
 
